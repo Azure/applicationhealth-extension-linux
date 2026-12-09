@@ -54,7 +54,7 @@ jobs:
         sudo npm install -g bats
 
     - name: Setup bats libs
-      uses: bats-core/bats-action@0ae349dad1aa69308725a48b91b5d6ca647040bc # 1.5.6
+      uses: bats-core/bats-action@3566550e0f594451ac0f58fcbfdeca93aa29a45e # 4.1.0
       with:
         assert-install: true
         support-install: true
